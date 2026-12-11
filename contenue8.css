@@ -1,0 +1,157 @@
+footer {
+    position: relative;
+    max-height: 489px;
+    box-sizing: border-box;
+    isolation: isolate;
+    margin: 80px 0px;
+}
+
+footer .fond {
+    position: absolute;
+    inset: 0;
+    width: 1680px;
+    height: 489px;
+    object-fit: cover;
+    z-index: -1;
+}
+
+footer .back {
+    position: absolute;
+    width: 1680px;
+    height: 469px;
+    top: 20px;
+    z-index: 1;
+    background: #152237;
+}
+
+.logo-footer {
+    position: absolute;
+    top: 129px;
+    left: 96px;
+    z-index: 2;
+
+    width: 243px;
+    height: 87px;
+}
+
+.textinfo1, .textinfo2 {
+    position: relative;
+    color: white;
+    z-index: 2;
+}
+
+.textinfo1 h2 {
+    position: relative;
+    font-size: 15px;
+    top: 129px;
+    left: 627px;
+}
+
+.textinfo2 h2 {
+    position: relative;
+    font-size: 15px;
+    top: -5px;
+    left: 865px;
+}
+
+.textinfo1 p {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    font-size: 15px;
+    line-height: 10px;
+    top: 140px;
+    left: 627px;
+}
+
+.textinfo2 p {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    font-size: 15px;
+    width: 150px;
+    top: 3px;
+    left: 900px;
+}
+
+.connect2 {
+    border-radius: 5px;
+    border: none;
+    padding: 12px 24px;
+
+    position: relative;
+    top: -178px;
+    right: -1440px;
+    z-index: 2;
+}
+
+.inscri2 {
+    border-radius: 5px;
+    border: none;
+    padding: 12px 24px;
+    background: linear-gradient(to right, #44DD8A, #15B7E2);
+
+    position: relative;
+    top: -120px;
+    right: -1315px;
+    z-index: 2;
+}
+
+.imgc {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    width: 20px;
+    height: 20px;
+
+    position: relative;
+    top: -110px;
+    left: 865px;
+    z-index: 2;
+}
+
+.container2 {
+    position: relative;
+    border: 1px solid #44DD8A;
+    width: 1460px;
+    top: -30px;
+    left: 96px;
+    margin: 0;
+    z-index: 2;
+}
+
+.final {
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    background: transparent;
+
+    position: relative;
+    font-size: 12px;
+    top: -30px;
+    left: 72px;
+    z-index: 2;
+}
+
+.socio {
+    position: absolute;
+    background: transparent;
+    left: 1354px;
+    bottom: 30px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 0;
+    color: white;
+    font-size: 12px;
+    white-space: nowrap;
+    border: none;
+    z-index: 2;
+}
+
+.socio img {
+    display: block;
+    width: 20px;
+    height: 20px;
+}

@@ -1,0 +1,40 @@
+#contenue6 {
+    position: relative;
+    width: 1680px;
+    min-height: 740px;
+    box-sizing: border-box;
+    background: linear-gradient(to right, #F5F5F5 50%, #152237 50%);
+    display: flow-root; 
+}
+
+#contenue6 > h2 {
+    text-transform: uppercase;
+    color: #152237;
+    font-size: 40px;
+    margin: 183px 0 0 103px;
+}
+
+.propos {
+    display: grid;
+    gap: 12px;
+    margin: 30px 0 0 103px;
+}
+
+.textp {
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+    gap: 20px;
+}
+
+#contenue6 p {
+    font-size: 18px;
+    line-height: 28px;
+    margin: 0;
+}
+
+#contenue6 img {
+    position: absolute;
+    top: 40%;
+    left: 1050px;
+}

@@ -1,0 +1,58 @@
+#contenue5 {
+    position: relative;
+    width: 1680px;
+    min-height: 641px;
+    box-sizing: border-box;
+    background-color: #44DD8A;
+    display: flow-root;
+}
+
+#contenue5 > h1 {
+    text-transform: uppercase;
+    width: 550px;
+    color: #152237;
+    font-size: 40px;
+    margin: 76px 0 0 912px;
+}
+
+.cformation {
+    display: grid;
+    grid-template-columns: 28px minmax(0, 686px);
+    gap: 12px;
+    margin: 36px 0 0 912px;
+}
+
+.iconlist2 {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding-top: 2px;
+}
+
+.iconlist2 img {
+    width: 22px;
+    height: 22px;
+}
+
+.iconlist2 img:last-child {
+    margin-top: 120px;
+}
+
+.textlist2 {
+    display: flex;
+    flex-direction: column;
+    width: 550px;
+    gap: 15px;
+}
+
+.textlist2 p {
+    font-size: 24px;
+    margin: 0;
+}
+
+.imgContenue5 {
+    position: absolute;
+    top: 80px;
+    left: 100px;
+    width: 729px;
+}

@@ -1,0 +1,82 @@
+#contenue7 {
+    position: relative;
+    width: 1680px;
+    min-height: 585.58px;
+    box-sizing: border-box;
+    display: flow-root;
+}
+
+#contenue7 > h2 {
+    position: relative;
+    color:#152237;
+
+    text-transform: uppercase;
+    margin: 36px;
+
+    text-align: center;
+    font-size: 40px;
+}
+
+.container {
+    position: relative;
+    border: 1px solid #44DD8A;
+    width: 330px;
+    margin: 0px 40%;
+}
+
+.NM {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 120px;
+    margin-top: 50px;
+    padding: 0 140px;
+    box-sizing: border-box;
+}
+.id .name, .id .mail {
+    color: white;
+    background-color:#152237;
+    border: none;
+
+    font-size: 15px;
+    width: 650px;
+    box-sizing: border-box;
+    padding: 15px;
+    text-align: left;
+
+}
+
+.id .message {
+    color: white;
+    background-color:#152237;
+    border: none;
+
+    font-size: 15px;
+    width: 1394px;
+    box-sizing: border-box;
+    padding: 15px;
+    padding-bottom: 175px;
+    text-align: left;
+
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top:50px;
+    position: static;
+}
+
+.send {
+    background-color:#44DD8A;
+    border: none;
+    border-radius: 5px;
+
+    font-size: 15px;
+    padding: 10px 150px;
+
+    display: block;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 66px;
+    position: static;
+}

@@ -1,0 +1,58 @@
+#contenue4 {
+    position: relative;
+    width: 1680px;
+    min-height: 641px;
+    box-sizing: border-box;
+    background-color: #F5F5F5;
+    display: flow-root;
+}
+
+#contenue4 > h1 {
+    text-transform: uppercase;
+    color: #152237;
+    font-size: 40px;
+    margin: 76px 0 0 98px;
+}
+
+.advantage {
+    display: grid;
+    grid-template-columns: 40px 616px;
+    gap: 20px;
+    margin: 40px 0 0 100px;
+}
+
+.iconlist {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.iconlist img {
+    width: 28px;
+    height: 28px;
+}
+
+.iconlist img:first-child {
+    width: 20px;
+    height: 18px;
+    margin: 5px;
+}
+
+.textlist {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.textlist p {
+    font-size: 24px;
+    width: 575px;
+    margin: 0;
+}
+
+.imgContenue4 {
+    position: absolute;
+    top: 80px;
+    right: 100px;
+    width: 727px;
+}
